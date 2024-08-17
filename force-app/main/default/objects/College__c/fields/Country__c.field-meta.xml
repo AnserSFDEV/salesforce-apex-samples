@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Country__c</fullName>
+    <externalId>false</externalId>
+    <label>Country</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Select_country_Zone__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>India</fullName>
+                <default>false</default>
+                <label>India</label>
+            </value>
+            <value>
+                <fullName>Chaina</fullName>
+                <default>false</default>
+                <label>Chaina</label>
+            </value>
+            <value>
+                <fullName>usa</fullName>
+                <default>false</default>
+                <label>usa</label>
+            </value>
+            <value>
+                <fullName>Russia</fullName>
+                <default>false</default>
+                <label>Russia</label>
+            </value>
+            <value>
+                <fullName>Nepal</fullName>
+                <default>false</default>
+                <label>Nepal</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>North side</controllingFieldValue>
+            <valueName>Chaina</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North side</controllingFieldValue>
+            <valueName>Russia</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>North side</controllingFieldValue>
+            <valueName>Nepal</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South side</controllingFieldValue>
+            <valueName>India</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>South side</controllingFieldValue>
+            <valueName>usa</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>
